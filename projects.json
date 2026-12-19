@@ -1,5 +1,59 @@
 [
   {
+    "id": "db-mtt-nac",
+    "category": "pwa",
+    "image": "assets/images/dashboard-ecuador-general.png",
+    "images": [
+      {
+        "src": "assets/images/dashboard-ecuador-general.png",
+        "alt": "Vista general del tablero nacional de monitoreo de infraestructura crítica en Ecuador"
+      },
+      {
+        "src": "assets/images/dashboard-ecuador-filtrado.png",
+        "alt": "Vista filtrada por provincia del tablero de monitoreo de infraestructura crítica"
+      }
+    ],
+    "imageAlt": {
+      "es": "Dashboard interactivo de monitoreo nacional de infraestructura crítica en Ecuador construido con Python, Pandas y Power BI",
+      "en": "Interactive national critical infrastructure monitoring dashboard in Ecuador built with Python, Pandas, and Power BI"
+    },
+    "badgeIcon": "fa-solid fa-chart-column",
+    "badgeText": {
+      "es": "Analítica & BI (Datos simulados)",
+      "en": "Analytics & BI (Simulated data)"
+    },
+    "title": {
+      "es": "Sistema de Monitoreo de Infraestructura (Python + Power BI)",
+      "en": "Infrastructure Monitoring System (Python + Power BI)"
+    },
+    "liveDemo": "https://jose-beeb.github.io/DB_mtt_nac/",
+    "videoDemo": null,
+    "repoUrl": "https://github.com/Jose-beeb/DB_mtt_nac",
+    "isPrivate": false,
+    "description": {
+      "es": "Dashboard ejecutivo multisede para seguimiento de mantenimiento preventivo y correctivo en Ecuador. Incluye pipeline ETL en Python/Pandas con pruebas automatizadas (pytest), modelo estrella en Power BI y medidas DAX (SLA 72h, MTTR, disponibilidad). Nota: utiliza datos 100% simulados por confidencialidad.",
+      "en": "Multi-site executive dashboard for tracking preventive and corrective maintenance across Ecuador. Includes a Python/Pandas ETL pipeline with automated pytest checks, Power BI star schema, and DAX measures (72h SLA, MTTR, uptime). Note: uses 100% simulated data for confidentiality."
+    },
+    "highlights": [
+      {
+        "icon": "fa-solid fa-desktop",
+        "es": "<strong>Dashboard Web (Escritorio):</strong> jose-beeb.github.io/DB_mtt_nac",
+        "en": "<strong>Web Dashboard (Desktop):</strong> jose-beeb.github.io/DB_mtt_nac"
+      },
+      {
+        "icon": "fa-solid fa-code",
+        "es": "<strong>ETL & Calidad:</strong> Pipeline Python/Pandas con validación pytest y log auditable JSON",
+        "en": "<strong>ETL & Quality:</strong> Python/Pandas pipeline with pytest checks and auditable JSON log"
+      },
+      {
+        "icon": "fa-solid fa-shield-halved",
+        "es": "<strong>Confidencialidad:</strong> Datos 100% simulados (sin información real ni clínica)",
+        "en": "<strong>Confidentiality:</strong> 100% simulated data (no real or clinical records)"
+      }
+    ],
+    "techTags": ["Python", "Pandas", "Power BI", "DAX", "ETL"]
+  },
+  {
     "id": "goat",
     "category": "pwa",
     "image": "assets/images/the-goat.png",
@@ -109,7 +163,7 @@
       "es": "Compukit Taller — Sistema de Gestión Técnica",
       "en": "Compukit Workshop — Technical Management PWA"
     },
-    "liveDemo": "https://jose-beeb.github.io/compukit-taller/",
+    "liveDemo": "https://compukit-taller.jaacunainusa.workers.dev",
     "videoDemo": null,
     "repoUrl": null,
     "isPrivate": true,
@@ -120,8 +174,8 @@
     "highlights": [
       {
         "icon": "fa-solid fa-globe",
-        "es": "<strong>Enlace en vivo:</strong> jose-beeb.github.io/compukit-taller",
-        "en": "<strong>Live Demo:</strong> jose-beeb.github.io/compukit-taller"
+        "es": "<strong>Enlace en vivo:</strong> compukit-taller.jaacunainusa.workers.dev",
+        "en": "<strong>Live Demo:</strong> compukit-taller.jaacunainusa.workers.dev"
       },
       {
         "icon": "fa-solid fa-microphone-lines",

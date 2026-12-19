@@ -46,7 +46,7 @@ const translations = {
     "terminal.val.focus2": "Automatización Industrial (PLC / SCADA)",
     "terminal.val.focus3": "Robótica & Control Adaptativo",
     "terminal.key.leadership": "liderazgo",
-    "terminal.val.leadership": "Section Lead Ecuador — IEEEXtreme 19.0",
+    "terminal.val.leadership": "Zonal Lead — IEEEXtreme 20.0 / Section Lead 19.0",
     "terminal.key.cert": "certificacion",
     "terminal.val.cert": "Global Leadership (Univ. of Cambridge)",
     "terminal.badge.hw": "Hardware",
@@ -93,6 +93,14 @@ const translations = {
     "flipbook.title": "Catálogo Táctil de Ingeniería & I+D",
     "flipbook.description": "Experiencia editorial interactiva tipo libro abierto. Desliza o arrastra las hojas con el ratón o en pantalla táctil para hojear los capítulos técnicos.",
 
+    // Project 0: DB_mtt_nac
+    "project.dbmtt.badge": "<i class='fa-solid fa-chart-column'></i> Analítica & BI (Datos simulados)",
+    "project.dbmtt.title": "Sistema de Monitoreo de Infraestructura (Python + Power BI)",
+    "project.dbmtt.desc": "Dashboard ejecutivo multisede para seguimiento de mantenimiento preventivo y correctivo en Ecuador. Incluye pipeline ETL en Python/Pandas con pruebas automatizadas (pytest), modelo estrella en Power BI y medidas DAX (SLA 72h, MTTR, disponibilidad). Nota: utiliza datos 100% simulados por confidencialidad.",
+    "project.dbmtt.hl1": "<strong>Dashboard Web (Escritorio):</strong> <a href='https://jose-beeb.github.io/DB_mtt_nac/' target='_blank' class='highlight-link'>jose-beeb.github.io/DB_mtt_nac</a>",
+    "project.dbmtt.hl2": "<strong>ETL & Calidad:</strong> Pipeline Python/Pandas con validación pytest y log auditable JSON",
+    "project.dbmtt.hl3": "<strong>Confidencialidad:</strong> Datos 100% simulados (sin información real ni clínica)",
+
     // Project 1: THE GOAT
     "project.goat.badge": "Plataforma Web & RFID",
     "project.goat.title": "THE GOAT — Sistema Gift Cards & RFID Tap-Beer",
@@ -114,7 +122,7 @@ const translations = {
     "project.compukit.badge": "PWA & Modo Offline",
     "project.compukit.title": "Compukit Taller — Sistema de Gestión Técnica",
     "project.compukit.desc": "Aplicación web progresiva para recepción y seguimiento de soporte técnico de hardware con arquitectura sin conexión, dictado por voz y sincronización en la nube.",
-    "project.compukit.hl1": "<strong>Enlace en vivo:</strong> <a href='https://jose-beeb.github.io/compukit-taller/' target='_blank' class='highlight-link'>jose-beeb.github.io/compukit-taller</a>",
+    "project.compukit.hl1": "<strong>Enlace en vivo:</strong> <a href='https://compukit-taller.jaacunainusa.workers.dev' target='_blank' class='highlight-link'>compukit-taller.jaacunainusa.workers.dev</a>",
     "project.compukit.hl2": "<strong>Entrada:</strong> Dictado por voz con Web Speech API y captura de cámara",
     "project.compukit.hl3": "<strong>Sincronización:</strong> Cola local en LocalStorage conectada con Google Apps Script y Drive",
 
@@ -163,6 +171,11 @@ const translations = {
     "exp.title": "Experiencia Profesional y Liderazgo",
     "exp.description": "Historial de contribución en ingeniería, investigación, soporte tecnológico y dirección comunitaria.",
     
+    "exp.item0.role": "Jefe de Mantenimiento",
+    "exp.item0.date": "Sep. 2026 – Presente",
+    "exp.item0.company": "Nefromedic S.A. — Ecuador (Operación multisede: Quito, Machala, El Coca)",
+    "exp.item0.desc": "Gestión de mantenimiento preventivo y correctivo de equipos críticos de hemodiálisis (Nipro y Nikkiso), plantas de ósmosis inversa y sistemas eléctricos de alta potencia. Desarrollo de herramientas de seguimiento, control de KPIs de operatividad y reportes técnicos multisede con Python (Pandas) y Power BI (DAX, Power Query).",
+
     "exp.item1.role": "Pasante de Ingeniería Mecatrónica (I+D Aeroespacial)",
     "exp.item1.date": "Mar. 2026 – Jun. 2026",
     "exp.item1.company": "CIDFAE — Centro de Investigación y Desarrollo de la FAE",
@@ -259,7 +272,7 @@ const translations = {
     "terminal.val.focus2": "Industrial Automation (PLC / SCADA)",
     "terminal.val.focus3": "Robotics & Adaptive Control",
     "terminal.key.leadership": "leadership",
-    "terminal.val.leadership": "Ecuador Section Lead — IEEEXtreme 19.0",
+    "terminal.val.leadership": "Zonal Lead — IEEEXtreme 20.0 / Section Lead 19.0",
     "terminal.key.cert": "certification",
     "terminal.val.cert": "Global Leadership (Univ. of Cambridge)",
     "terminal.badge.hw": "Hardware",
@@ -306,6 +319,14 @@ const translations = {
     "flipbook.title": "Tactile Engineering & R&D Catalogue",
     "flipbook.description": "Open-book interactive editorial experience. Swipe or drag pages with mouse or touch gestures to browse through technical engineering chapters.",
 
+    // Project 0: DB_mtt_nac
+    "project.dbmtt.badge": "<i class='fa-solid fa-chart-column'></i> Analytics & BI (Simulated data)",
+    "project.dbmtt.title": "Infrastructure Monitoring System (Python + Power BI)",
+    "project.dbmtt.desc": "Multi-site executive dashboard for tracking preventive and corrective maintenance across Ecuador. Includes a Python/Pandas ETL pipeline with automated pytest checks, Power BI star schema, and DAX measures (72h SLA, MTTR, uptime). Note: uses 100% simulated data for confidentiality.",
+    "project.dbmtt.hl1": "<strong>Web Dashboard (Desktop):</strong> <a href='https://jose-beeb.github.io/DB_mtt_nac/' target='_blank' class='highlight-link'>jose-beeb.github.io/DB_mtt_nac</a>",
+    "project.dbmtt.hl2": "<strong>ETL & Quality:</strong> Python/Pandas pipeline with pytest checks and auditable JSON log",
+    "project.dbmtt.hl3": "<strong>Confidentiality:</strong> 100% simulated data (no real or clinical records)",
+
     // Project 1: THE GOAT
     "project.goat.badge": "Web Platform & RFID",
     "project.goat.title": "THE GOAT — Digital Gift Cards & RFID Tap-Beer",
@@ -327,7 +348,7 @@ const translations = {
     "project.compukit.badge": "PWA & Offline Mode",
     "project.compukit.title": "Compukit Taller — Technical Service Management",
     "project.compukit.desc": "Progressive Web App for hardware diagnostic logging and repair tracking with offline-first local storage, voice dictation, and cloud synchronization.",
-    "project.compukit.hl1": "<strong>Live App:</strong> <a href='https://jose-beeb.github.io/compukit-taller/' target='_blank' class='highlight-link'>jose-beeb.github.io/compukit-taller</a>",
+    "project.compukit.hl1": "<strong>Live App:</strong> <a href='https://compukit-taller.jaacunainusa.workers.dev' target='_blank' class='highlight-link'>compukit-taller.jaacunainusa.workers.dev</a>",
     "project.compukit.hl2": "<strong>Input:</strong> Voice-to-text dictation via Web Speech API and live camera capture",
     "project.compukit.hl3": "<strong>Sync:</strong> LocalStorage queue connected to serverless Google Apps Script & Drive",
 
@@ -375,6 +396,11 @@ const translations = {
     "exp.tag": "Career & Responsibility",
     "exp.title": "Professional Experience & Leadership",
     "exp.description": "Track record in mechatronics engineering, aerospace R&D, hardware diagnostic support, and international student direction.",
+
+    "exp.item0.role": "Maintenance Manager",
+    "exp.item0.date": "Sep. 2026 – Present",
+    "exp.item0.company": "Nefromedic S.A. — Ecuador (Multi-site operations: Quito, Machala, El Coca)",
+    "exp.item0.desc": "Preventive and corrective maintenance management for critical hemodialysis units (Nipro and Nikkiso), reverse osmosis plants, and high-power electrical systems. Built maintenance tracking tools, uptime KPI controls, and multi-site technical reports using Python (Pandas) and Power BI (DAX, Power Query).",
 
     "exp.item1.role": "Mechatronics Engineering Intern (Aerospace R&D)",
     "exp.item1.date": "Mar. 2026 – Jun. 2026",

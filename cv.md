@@ -1,16 +1,16 @@
 # José Andrés Acuña Herrera
-**Ingeniero Mecatrónico | Automatización, Sistemas Embebidos, IoT & Liderazgo Técnico**
+**Ingeniero Mecatrónico | Python, Power BI, Analítica de Datos & Automatización**
 
 📍 Sangolquí / Quito, Ecuador  
 📱 +593 99 847 9829  
-✉️ [jaacunainusa@gmail.com](mailto:jaacunainusa@gmail.com) | [jaacuna@ieee.org](mailto:jaacuna@ieee.org)  
+✉️ [ing.jose.acuna.02@gmail.com](mailto:ing.jose.acuna.02@gmail.com) | [jaacuna@ieee.org](mailto:jaacuna@ieee.org)  
 🔗 [LinkedIn](https://linkedin.com/in/joseacuñah) | 🐙 [GitHub](https://github.com/jose-beeb)
 
 ---
 
 ## 🎯 Perfil Profesional
 
-Ingeniero Mecatrónico graduado de la **Universidad de las Fuerzas Armadas ESPE**, especializado en la convergencia entre hardware, control inteligente, automatización industrial y desarrollo de software embebido. Experiencia en diseño de sistemas ciberfísicos, prototipado rápido, modelado 3D e implementación de arquitecturas IoT / SCADA para aplicaciones biomédicas, agrícolas e industriales.
+Ingeniero Mecatrónico enfocado en **Python, análisis de datos, diseño de dashboards ejecutivos (Power BI) y monitoreo de sistemas críticos** en operaciones multisede. Graduado de la **Universidad de las Fuerzas Armadas ESPE**, con experiencia complementaria en automatización industrial, control inteligente, sistemas embebidos e infraestructura tecnológica (IoT / SCADA).
 
 Sólida trayectoria de liderazgo internacional en **IEEE**, gestionando ramas estudiantiles, capítulos técnicos (EMBS, RAS) y liderando la sección Ecuador de la competencia global de programación IEEEXtreme. Destacada capacidad analítica, resolución de problemas en entornos de alta exigencia, comunicación asertiva y gestión multicultural de proyectos.
 
@@ -18,16 +18,23 @@ Sólida trayectoria de liderazgo internacional en **IEEE**, gestionando ramas es
 
 ## 🛠️ Habilidades Técnicas y Competencias
 
+* **Programación y Análisis de Datos:** Python (Pandas, FastAPI, pytest), Power BI (DAX, Power Query, modelo estrella), Bases de Datos (SQL / PostgreSQL), ETL, Microsoft Excel (Avanzado), C, C++ (Arduino / ESP-IDF), MATLAB, Git & GitHub.
 * **Automatización y Control:** Siemens S7-1200 / S7-1500, TIA Portal (SCL/KOP), Factory I/O, HMI (Kinco DTools v4.5.6), Ignition SCADA, OPC UA, Node-RED, FlexSim, LabVIEW, VNC Viewer.
 * **Sistemas Embebidos e IoT:** ESP32, ESP8266, Raspberry Pi 5, LoRa / LoRaWAN, protocolos I2C, SPI, UART, encoders magnéticos (AS5600), celdas de carga (HX711), sensores ambientales y de telemetría.
 * **Control, Robótica y Simulación:** ROS 2, MATLAB & Simulink, Simscape, Multibody, Control Difuso (Fuzzy Logic), Machine Learning aplicado (Random Forest, Scikit-learn).
 * **Diseño CAD/CAM/CAE y Electrónica:** Autodesk Inventor, SolidWorks, ANSYS (Diseño Mecánico), AutoCAD Electrical, KiCad, Proteus, Multisim, Impresión 3D FDM (Bambu Lab / Creality), corte y grabado láser.
-* **Programación y Análisis de Datos:** Python (FastAPI, NumPy, Pandas), C, C++ (Arduino / ESP-IDF), MATLAB, Microsoft Excel (Avanzado), Power BI (Básico), Git & GitHub.
 * **Competencias Interpersonales:** Liderazgo de equipos multidisciplinarios, gestión ágil de proyectos, resolución analítica de problemas, comunicación multicultural y diagnóstico técnico.
 
 ---
 
 ## 💼 Experiencia Profesional
+
+### **Nefromedic S.A.**
+**Jefe de Mantenimiento** | *Sep. 2026 – Presente* | *Ecuador (Operación multisede: Quito, Machala, El Coca)*
+* Desarrollo de herramientas de seguimiento de mantenimientos, control de indicadores clave de operatividad y generación de reportes técnicos multisede mediante Python (Pandas) y dashboards en Power BI (DAX, Power Query).
+* Ejecución de mantenimiento preventivo y correctivo, diagnóstico y calibración de equipos críticos de hemodiálisis (unidades Nipro y Nikkiso) e infraestructura médica de soporte.
+* Operación y supervisión de plantas de tratamiento de agua por ósmosis inversa, celdas de conductividad, circuitos hidráulicos y sistemas eléctricos de alta potencia.
+* Elaboración de informes de servicio técnico, gestión del ciclo de vida de filtros de endotoxinas y cumplimiento riguroso de normativas sanitarias y bioseguridad.
 
 ### **CIDFAE — Centro de Investigación y Desarrollo de la Fuerza Aérea Ecuatoriana**
 **Pasante de Ingeniería Mecatrónica (I+D Aeroespacial)** | *Mar. 2026 – Jun. 2026* | *Sangolquí, Ecuador*
@@ -54,6 +61,10 @@ Sólida trayectoria de liderazgo internacional en **IEEE**, gestionando ramas es
 
 ## 🚀 Proyectos de Ingeniería Destacados
 
+### 0. Sistema de Monitoreo Nacional de Infraestructura Crítica (`DB_mtt_nac`) ([Demo Web](https://jose-beeb.github.io/DB_mtt_nac/) | [GitHub](https://github.com/Jose-beeb/DB_mtt_nac))
+* **Arquitectura:** Pipeline ETL reproducible en Python (Pandas) con pruebas automatizadas (`pytest`), log auditable de calidad (`JSON`) y modelo estrella en Power BI con medidas DAX (SLA 72h, MTTR, disponibilidad y mapa de Ecuador).
+* **Confidencialidad:** Utiliza datos **100% simulados** (sin información real ni clínica).
+
 ### 1. THE GOAT — Sistema Automatizado de Gift Cards & RFID Tap-Beer ([Live Demo: the-goat-giftcards.vercel.app](https://the-goat-giftcards.vercel.app))
 * **Arquitectura:** Aplicación Web Fullstack en producción (Next.js, React, TypeScript, Vercel) para venta de gift cards y recarga de saldo en manillas RFID de autoservicio cervecero *(Código privado/comercial)*.
 * **Seguridad & Base de Datos:** Supabase (PostgreSQL + RLS), procedimiento RPC atómico `redeem_gift_card` con bloqueo `FOR UPDATE` para prevenir race conditions y generación de tokens de 24 bytes (SHA-256).
@@ -64,7 +75,7 @@ Sólida trayectoria de liderazgo internacional en **IEEE**, gestionando ramas es
 * **Control & Cinemática:** Despacho directo HOME ➔ Casillero, reubicación coordinada entre estaciones, simulación de sensores RFID (A-E) y gestión de seguridad modal (QMessageBox).
 * **Comunicaciones:** Generación y parseo de tramas JSON de alta velocidad enviadas por puerto serial hacia microcontroladores.
 
-### 3. Compukit Taller — Sistema PWA de Gestión Técnica Offline-First ([En Vivo](https://jose-beeb.github.io/compukit-taller/) | [GitHub](https://github.com/Jose-beeb/compukit-taller))
+### 3. Compukit Taller — Sistema PWA de Gestión Técnica Offline-First ([En Vivo](https://compukit-taller.jaacunainusa.workers.dev) | [GitHub](https://github.com/Jose-beeb/compukit-taller))
 * **Arquitectura:** Progressive Web App (PWA) con Service Workers, LocalStorage sync resiliente y diseño adaptable.
 * **APIs & Backend:** Web Speech API para dictado por voz de diagnósticos, compresión Canvas para fotos de hardware y backend serverless en Google Apps Script enlazado a Google Drive y Sheets.
 * **Automatización:** Emisión de comprobantes digitales en PDF con jsPDF e integración de notificaciones vía WhatsApp Deep Links.
@@ -87,6 +98,8 @@ Sólida trayectoria de liderazgo internacional en **IEEE**, gestionando ramas es
 
 ## 🌐 Liderazgo y Experiencia Internacional
 
+* **Zonal Lead — IEEEXtreme 20.0** *(2026)*  
+  Coordinación zonal de ramas estudiantiles y seguimiento operativo de equipos en la competencia global de programación IEEE.
 * **Ecuador Section Lead — IEEEXtreme 19.0** *(Mar. 2025 – Dic. 2025)*  
   Coordinación nacional de ramas estudiantiles universitarias para la competencia global de programación, soporte a embajadores y gestión de logística técnica.
 * **Presidente / Chair — Rama Estudiantil IEEE ESPE** *(Ene. 2025 – Feb. 2026)*  

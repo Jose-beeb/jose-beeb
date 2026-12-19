@@ -225,8 +225,8 @@
   <span class="json-key">"titulo"</span>: <span class="json-str">"Ingeniero Mecatrónico"</span>,
   <span class="json-key">"hardware"</span>: [<span class="json-str">"ESP32"</span>, <span class="json-str">"RPi 5"</span>, <span class="json-str">"LoRaWAN"</span>, <span class="json-str">"STM32"</span>],
   <span class="json-key">"industrial"</span>: [<span class="json-str">"PLC Siemens"</span>, <span class="json-str">"SCADA"</span>, <span class="json-str">"OPC UA"</span>, <span class="json-str">"HMI"</span>],
-  <span class="json-key">"software"</span>: [<span class="json-str">"Next.js"</span>, <span class="json-str">"FastAPI"</span>, <span class="json-str">"TypeScript"</span>, <span class="json-str">"Python"</span>],
-  <span class="json-key">"liderazgo"</span>: <span class="json-str">"Section Lead Ecuador — IEEEXtreme 19.0"</span>,
+  <span class="json-key">"software"</span>: [<span class="json-str">"Next.js"</span>, <span class="json-str">"FastAPI"</span>, <span class="json-str">"TypeScript"</span>, <span class="json-str">"Python"</span>, <span class="json-str">"Power BI"</span>, <span class="json-str">"Pandas"</span>],
+  <span class="json-key">"liderazgo"</span>: <span class="json-str">"Zonal Lead — IEEEXtreme 20.0"</span>,
   <span class="json-key">"certificacion"</span>: <span class="json-str">"Global Leadership (Univ. of Cambridge)"</span>,
   <span class="json-key">"disponibilidad"</span>: <span class="json-str">"Proyectos de Alto Impacto"</span>
 }</code></pre>
@@ -353,6 +353,8 @@
               <span class="skill-tag">ANSYS CAE</span>
               <span class="skill-tag">KiCad & Proteus</span>
               <span class="skill-tag">Python (FastAPI, Pandas)</span>
+              <span class="skill-tag">Power BI (DAX, Power Query)</span>
+              <span class="skill-tag">SQL / PostgreSQL</span>
               <span class="skill-tag">C / C++</span>
               <span class="skill-tag">Impresión 3D Bambu Lab</span>
               <span class="skill-tag">Git & GitHub</span>
@@ -383,6 +385,46 @@
 
         <!-- Projects Grid -->
         <div class="projects-grid" id="projects-grid">
+
+          <!-- Project #1: DB_mtt_nac -->
+          <article class="project-card reveal-on-scroll" data-category="pwa">
+            <div class="project-card-banner has-photo">
+              <img src="assets/images/dashboard-ecuador-general.png" alt="Dashboard de Monitoreo Nacional de Infraestructura Crítica" class="project-banner-img" id="dbmtt-main-img" onclick="openImageModal(this.src, 'Sistema de Monitoreo de Infraestructura (Python + Power BI)')">
+              <div class="project-badge" data-i18n-html="project.dbmtt.badge"><i class="fa-solid fa-chart-column"></i> Analítica & BI (Datos simulados)</div>
+            </div>
+            <div class="project-card-body">
+              <div class="project-title-row">
+                <h3 class="project-title" data-i18n="project.dbmtt.title">Sistema de Monitoreo de Infraestructura (Python + Power BI)</h3>
+                <div class="project-actions">
+                  <a href="https://jose-beeb.github.io/DB_mtt_nac/" target="_blank" class="btn-live-demo" title="Abrir Dashboard en Vivo">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i> <span data-i18n="btn.view_app">Ver aplicación</span>
+                  </a>
+                  <a href="https://github.com/Jose-beeb/DB_mtt_nac" target="_blank" class="project-repo-link" title="Ver código en GitHub">
+                    <i class="fa-brands fa-github"></i>
+                  </a>
+                </div>
+              </div>
+              <p class="project-desc" data-i18n="project.dbmtt.desc">
+                Dashboard ejecutivo multisede para seguimiento de mantenimiento preventivo y correctivo en Ecuador. Incluye pipeline ETL en Python/Pandas con pruebas automatizadas (pytest), modelo estrella en Power BI y medidas DAX (SLA 72h, MTTR, disponibilidad). Nota: utiliza datos 100% simulados por confidencialidad.
+              </p>
+              <div class="project-thumbnail-gallery">
+                <img src="assets/images/dashboard-ecuador-general.png" alt="Vista general Ecuador" class="thumb-img active" onclick="swapMainImage('dbmtt-main-img', this.src)">
+                <img src="assets/images/dashboard-ecuador-filtrado.png" alt="Vista filtrada por provincia" class="thumb-img" onclick="swapMainImage('dbmtt-main-img', this.src)">
+              </div>
+              <div class="project-highlights">
+                <div class="highlight-item"><i class="fa-solid fa-desktop"></i> <span data-i18n-html="project.dbmtt.hl1"><strong>Dashboard Web (Escritorio):</strong> <a href="https://jose-beeb.github.io/DB_mtt_nac/" target="_blank" class="highlight-link">jose-beeb.github.io/DB_mtt_nac</a></span></div>
+                <div class="highlight-item"><i class="fa-solid fa-code"></i> <span data-i18n-html="project.dbmtt.hl2"><strong>ETL & Calidad:</strong> Pipeline Python/Pandas con validación pytest y log auditable JSON</span></div>
+                <div class="highlight-item"><i class="fa-solid fa-shield-halved"></i> <span data-i18n-html="project.dbmtt.hl3"><strong>Confidencialidad:</strong> Datos 100% simulados (sin información real ni clínica)</span></div>
+              </div>
+              <div class="project-tech-tags">
+                <span>Python</span>
+                <span>Pandas</span>
+                <span>Power BI</span>
+                <span>DAX</span>
+                <span>ETL</span>
+              </div>
+            </div>
+          </article>
 
           <!-- Project: THE GOAT -->
           <article class="project-card reveal-on-scroll" data-category="pwa">
@@ -468,7 +510,7 @@
               <div class="project-title-row">
                 <h3 class="project-title" data-i18n="project.compukit.title">Compukit Taller — Sistema de Gestión Técnica</h3>
                 <div class="project-actions">
-                  <a href="https://jose-beeb.github.io/compukit-taller/" target="_blank" class="btn-live-demo" title="Probar PWA en Vivo">
+                  <a href="https://compukit-taller.jaacunainusa.workers.dev" target="_blank" class="btn-live-demo" title="Probar PWA en Vivo">
                     <i class="fa-solid fa-arrow-up-right-from-square"></i> <span data-i18n="btn.view_app">Ver aplicación</span>
                   </a>
                   <a href="https://github.com/Jose-beeb/compukit-taller" target="_blank" class="project-repo-link" title="Ver código en GitHub">
@@ -481,7 +523,7 @@
               </p>
               
               <div class="project-highlights">
-                <div class="highlight-item"><i class="fa-solid fa-globe"></i> <span data-i18n-html="project.compukit.hl1"><strong>Enlace en vivo:</strong> <a href="https://jose-beeb.github.io/compukit-taller/" target="_blank" class="highlight-link">jose-beeb.github.io/compukit-taller</a></span></div>
+                <div class="highlight-item"><i class="fa-solid fa-globe"></i> <span data-i18n-html="project.compukit.hl1"><strong>Enlace en vivo:</strong> <a href="https://compukit-taller.jaacunainusa.workers.dev" target="_blank" class="highlight-link">compukit-taller.jaacunainusa.workers.dev</a></span></div>
                 <div class="highlight-item"><i class="fa-solid fa-microphone-lines"></i> <span data-i18n-html="project.compukit.hl2"><strong>Entrada:</strong> Dictado por voz con Web Speech API y captura de cámara</span></div>
                 <div class="highlight-item"><i class="fa-solid fa-cloud-arrow-up"></i> <span data-i18n-html="project.compukit.hl3"><strong>Sincronización:</strong> Cola local en LocalStorage conectada con Google Apps Script y Drive</span></div>
               </div>
@@ -668,6 +710,21 @@
 
         <div class="timeline-container">
           
+          <!-- Item 0: Current Role -->
+          <div class="timeline-item reveal-on-scroll">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <span class="timeline-role" data-i18n="exp.item0.role">Jefe de Mantenimiento</span>
+                <span class="timeline-date" data-i18n="exp.item0.date">Sep. 2026 – Presente</span>
+              </div>
+              <span class="timeline-company" data-i18n="exp.item0.company">Nefromedic S.A. — Ecuador (Operación multisede: Quito, Machala, El Coca)</span>
+              <p class="timeline-desc" data-i18n="exp.item0.desc">
+                Gestión de mantenimiento preventivo y correctivo de equipos críticos de hemodiálisis (Nipro y Nikkiso), plantas de ósmosis inversa y sistemas eléctricos de alta potencia. Desarrollo de herramientas de seguimiento, control de KPIs de operatividad y reportes técnicos multisede con Python (Pandas) y Power BI (DAX, Power Query).
+              </p>
+            </div>
+          </div>
+
           <!-- Item 1 -->
           <div class="timeline-item reveal-on-scroll">
             <div class="timeline-dot"></div>
@@ -868,7 +925,7 @@
         <div class="contact-card reveal-on-scroll">
           <div class="contact-header text-center">
             <span class="section-tag" data-i18n="contact.tag">Comuniquémonos</span>
-            <h2 class="section-title" data-i18n="contact.title">¿Tenés un proyecto o querés sumar talento a tu equipo?</h2>
+            <h2 class="section-title" data-i18n="contact.title">¿Tienes un proyecto o quieres sumar talento a tu equipo?</h2>
             <p class="section-description" data-i18n="contact.desc">
               Estoy abierto a oportunidades en ingeniería mecatrónica, desarrollo de sistemas IoT, automatización industrial, control y liderazgo técnico.
             </p>
@@ -880,9 +937,9 @@
               <div class="link-icon"><i class="fa-solid fa-envelope"></i></div>
               <div class="link-details">
                 <span class="link-label" data-i18n="contact.email.label">Correo Principal</span>
-                <a href="mailto:jaacunainusa@gmail.com" class="link-value">jaacunainusa@gmail.com</a>
+                <a href="mailto:ing.jose.acuna.02@gmail.com" class="link-value">ing.jose.acuna.02@gmail.com</a>
               </div>
-              <button class="btn-copy" onclick="copyToClipboard('jaacunainusa@gmail.com')" title="Copiar correo">
+              <button class="btn-copy" onclick="copyToClipboard('ing.jose.acuna.02@gmail.com')" title="Copiar correo">
                 <i class="fa-regular fa-copy"></i>
               </button>
             </div>
@@ -998,13 +1055,13 @@
       <div class="footer-socials">
         <a href="https://github.com/jose-beeb" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
         <a href="https://linkedin.com/in/joseacuñah" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
-        <a href="mailto:jaacunainusa@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        <a href="mailto:ing.jose.acuna.02@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
       </div>
     </div>
   </footer>
 
   <!-- Floating Contact Mail Bubble (FAB) -->
-  <a href="mailto:jaacunainusa@gmail.com" class="floating-mail-bubble" id="floating-mail-bubble" aria-label="Enviar correo" title="¡Escríbeme un correo!">
+  <a href="mailto:ing.jose.acuna.02@gmail.com" class="floating-mail-bubble" id="floating-mail-bubble" aria-label="Enviar correo" title="¡Escríbeme un correo!">
     <span class="bubble-pulse"></span>
     <i class="fa-solid fa-envelope"></i>
     <span class="bubble-tag">¡Escríbeme!</span>

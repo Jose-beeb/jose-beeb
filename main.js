@@ -421,10 +421,22 @@ function renderDynamicProjects() {
     }
 
     const altText = (proj.imageAlt && (proj.imageAlt[currentLang] || proj.imageAlt['es'])) || titleText;
+    const bannerImgId = `proj-main-img-${proj.id}`;
+
+    // Optional Thumbnail Gallery for multi-image projects
+    let galleryHtml = '';
+    if (Array.isArray(proj.images) && proj.images.length > 1) {
+      const thumbs = proj.images.map((imgObj, i) => {
+        const src = typeof imgObj === 'string' ? imgObj : imgObj.src;
+        const alt = typeof imgObj === 'string' ? `${titleText} ${i + 1}` : (imgObj.alt || `${titleText} ${i + 1}`);
+        return `<img src="${src}" alt="${escapeHtml(alt)}" class="thumb-img${i === 0 ? ' active' : ''}" onclick="event.stopPropagation(); swapMainImage('${bannerImgId}', '${src}')">`;
+      }).join('');
+      galleryHtml = `<div class="project-thumbnail-gallery">${thumbs}</div>`;
+    }
 
     card.innerHTML = `
       <div class="project-card-banner has-photo" onclick="openProjectModal('${proj.id}')" title="Click para ver imagen, video o probar aplicación">
-        <img src="${proj.image}" alt="${escapeHtml(altText)}" class="project-banner-img" loading="lazy" decoding="async">
+        <img src="${proj.image}" id="${bannerImgId}" alt="${escapeHtml(altText)}" class="project-banner-img" loading="lazy" decoding="async">
         <div class="banner-action-overlay">
           <div class="overlay-btn-group">
             ${overlayButtonsHtml}
@@ -440,6 +452,7 @@ function renderDynamicProjects() {
           </div>
         </div>
         <p class="project-desc">${descText}</p>
+        ${galleryHtml}
         <div class="project-highlights">
           ${highlightsHtml}
         </div>
@@ -510,14 +523,24 @@ function openProjectModal(projId) {
 
   if (!modal || !mediaContainer) return;
 
-  const currentLang = window.currentLanguage || 'es';
+  const currentLang = document.documentElement.lang || localStorage.getItem('portfolio_lang') || 'es';
   const titleText = proj.title[currentLang] || proj.title['es'];
   const descText = proj.description[currentLang] || proj.description['es'];
   const badgeText = proj.badgeText[currentLang] || proj.badgeText['es'];
   const altText = (proj.imageAlt && (proj.imageAlt[currentLang] || proj.imageAlt['es'])) || titleText;
 
-  // Media
-  mediaContainer.innerHTML = `<img src="${proj.image}" alt="${escapeHtml(altText)}">`;
+  // Media (with optional multi-image switcher)
+  let modalThumbsHtml = '';
+  if (Array.isArray(proj.images) && proj.images.length > 1) {
+    modalThumbsHtml = `<div class="project-thumbnail-gallery" style="justify-content:center; margin-top:10px;">` +
+      proj.images.map((imgObj, i) => {
+        const src = typeof imgObj === 'string' ? imgObj : imgObj.src;
+        const alt = typeof imgObj === 'string' ? `${titleText} ${i + 1}` : (imgObj.alt || `${titleText} ${i + 1}`);
+        return `<img src="${src}" alt="${escapeHtml(alt)}" class="thumb-img${i === 0 ? ' active' : ''}" onclick="const mImg = document.getElementById('project-modal-main-img'); if (mImg) mImg.src='${src}'; this.parentElement.querySelectorAll('.thumb-img').forEach(t=>t.classList.remove('active')); this.classList.add('active');">`;
+      }).join('') +
+      `</div>`;
+  }
+  mediaContainer.innerHTML = `<img id="project-modal-main-img" src="${proj.image}" alt="${escapeHtml(altText)}">${modalThumbsHtml}`;
 
   // Details
   badgeEl.innerHTML = `<i class="${proj.badgeIcon}"></i> ${badgeText}`;

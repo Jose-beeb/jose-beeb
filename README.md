@@ -8,7 +8,7 @@
 [![Portafolio Web](https://img.shields.io/badge/🌐_Portafolio_Web-En_Vivo-00f2fe?style=for-the-badge)](https://jose-beeb.github.io/portafolio-/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/joseacuñah)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jose-beeb)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jaacunainusa@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ing.jose.acuna.02@gmail.com)
 [![CV Online](https://img.shields.io/badge/📄_Ver_CV-Online-4CAF50?style=for-the-badge)](https://jose-beeb.github.io/portafolio-/cv.html)
 [![Location](https://img.shields.io/badge/Ubicación-Ecuador-007ACC?style=for-the-badge&logo=google-maps&logoColor=white)](https://goo.gl/maps)
 
@@ -97,11 +97,11 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://jose-beeb.github.io/compukit-taller/"><img src="./assets/images/compukit.png" alt="Compukit Taller" width="100%"/></a>
-      <h3>🛠️ <a href="https://jose-beeb.github.io/compukit-taller/">Compukit Taller — PWA & Gestión Offline</a></h3>
+      <a href="https://compukit-taller.jaacunainusa.workers.dev"><img src="./assets/images/compukit.png" alt="Compukit Taller" width="100%"/></a>
+      <h3>🛠️ <a href="https://compukit-taller.jaacunainusa.workers.dev">Compukit Taller — PWA & Gestión Offline</a></h3>
       <p>Sistema Web Progresivo para órdenes de servicio técnico de hardware con arquitectura <i>offline-first</i>, dictado por voz y sincronización automática en la nube.</p>
       <ul>
-        <li><b>🌐 App en Vivo:</b> <a href="https://jose-beeb.github.io/compukit-taller/">jose-beeb.github.io/compukit-taller</a></li>
+        <li><b>🌐 App en Vivo:</b> <a href="https://compukit-taller.jaacunainusa.workers.dev">compukit-taller.jaacunainusa.workers.dev</a></li>
         <li><b>Frontend:</b> PWA instalable, Service Workers, Web Speech API y compresión Canvas.</li>
         <li><b>Backend & Sync:</b> Google Apps Script + Google Drive/Sheets + cola LocalStorage.</li>
         <li><b>Código:</b> <a href="https://github.com/Jose-beeb/compukit-taller">github.com/Jose-beeb/compukit-taller</a></li>
@@ -168,8 +168,8 @@
 
 ## 📬 Conectemos
 
-¿Tenés algún proyecto de mecatrónica, IoT o automatización en mente, o te gustaría colaborar en investigación y desarrollo?
+¿Tienes algún proyecto de mecatrónica, IoT o automatización en mente, o te gustaría colaborar en investigación y desarrollo?
 
-- 📧 **Correo:** [jaacunainusa@gmail.com](mailto:jaacunainusa@gmail.com) / [jaacuna@ieee.org](mailto:jaacuna@ieee.org)
+- 📧 **Correo:** [ing.jose.acuna.02@gmail.com](mailto:ing.jose.acuna.02@gmail.com) / [jaacuna@ieee.org](mailto:jaacuna@ieee.org)
 - 💼 **LinkedIn:** [linkedin.com/in/joseacuñah](https://linkedin.com/in/joseacuñah)
 - 📄 **Curriculum Vitae:** [Leer CV en Markdown](./cv.md)

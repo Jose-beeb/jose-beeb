@@ -472,7 +472,7 @@
     <header class="cv-header">
       <div class="cv-header-info">
         <h1>José Andrés Acuña Herrera</h1>
-        <h2>Ingeniero Mecatrónico | Automatización, Sistemas Embebidos, IoT & Liderazgo Técnico</h2>
+        <h2>Ingeniero Mecatrónico | Python, Power BI, Analítica de Datos & Automatización</h2>
         <div class="cv-contact-list">
           <div class="cv-contact-item">
             <i class="fa-solid fa-location-dot"></i>
@@ -484,7 +484,7 @@
           </div>
           <div class="cv-contact-item">
             <i class="fa-solid fa-envelope"></i>
-            <a href="mailto:jaacunainusa@gmail.com">jaacunainusa@gmail.com</a>
+            <a href="mailto:ing.jose.acuna.02@gmail.com">ing.jose.acuna.02@gmail.com</a>
           </div>
           <div class="cv-contact-item">
             <i class="fa-brands fa-linkedin"></i>
@@ -509,7 +509,7 @@
         <h3 class="cv-section-title"><i class="fa-solid fa-bullseye"></i> Perfil Profesional</h3>
         <div class="cv-text">
           <p>
-            Ingeniero Mecatrónico graduado de la <strong>Universidad de las Fuerzas Armadas ESPE</strong>, especializado en la convergencia entre hardware, control inteligente, automatización industrial y desarrollo de software embebido. Experiencia en diseño de sistemas ciberfísicos, prototipado rápido, modelado 3D e implementación de arquitecturas IoT / SCADA para aplicaciones biomédicas, agrícolas e industriales.
+            Ingeniero Mecatrónico enfocado en <strong>Python, análisis de datos, diseño de dashboards ejecutivos (Power BI) y monitoreo de sistemas críticos</strong> en operaciones multisede. Graduado de la <strong>Universidad de las Fuerzas Armadas ESPE</strong>, con experiencia complementaria en automatización industrial, control inteligente, sistemas embebidos e infraestructura tecnológica (IoT / SCADA).
           </p>
           <p>
             Sólida trayectoria de liderazgo internacional en <strong>IEEE</strong>, gestionando ramas estudiantiles, capítulos técnicos (EMBS, RAS) y liderando la sección Ecuador de la competencia global de programación IEEEXtreme. Destacada capacidad analítica, resolución de problemas en entornos de alta exigencia, comunicación asertiva y gestión multicultural de proyectos.
@@ -521,6 +521,10 @@
       <section class="cv-section">
         <h3 class="cv-section-title"><i class="fa-solid fa-microchip"></i> Habilidades Técnicas y Competencias</h3>
         <div class="cv-skills-grid">
+          <div class="cv-skill-group">
+            <strong>Programación y Análisis de Datos:</strong>
+            Python (Pandas, FastAPI, pytest), Power BI (DAX, Power Query, modelo estrella), Bases de Datos (SQL / PostgreSQL), ETL, Microsoft Excel (Avanzado), C, C++ (Arduino / ESP-IDF), MATLAB, Git & GitHub.
+          </div>
           <div class="cv-skill-group">
             <strong>Automatización y Control:</strong>
             Siemens S7-1200 / S7-1500, TIA Portal (SCL/KOP), Factory I/O, HMI (Kinco DTools v4.5.6), Ignition SCADA, OPC UA, Node-RED, FlexSim, LabVIEW, VNC Viewer.
@@ -538,10 +542,6 @@
             Autodesk Inventor, SolidWorks, ANSYS (Diseño Mecánico), AutoCAD Electrical, KiCad, Proteus, Multisim, Impresión 3D FDM (Bambu Lab / Creality), corte y grabado láser.
           </div>
           <div class="cv-skill-group">
-            <strong>Programación y Análisis de Datos:</strong>
-            Python (FastAPI, NumPy, Pandas), C, C++ (Arduino / ESP-IDF), MATLAB, Microsoft Excel (Avanzado), Power BI (Básico), Git & GitHub.
-          </div>
-          <div class="cv-skill-group">
             <strong>Competencias Interpersonales:</strong>
             Liderazgo de equipos multidisciplinarios, gestión ágil de proyectos, resolución analítica de problemas, comunicación multicultural y diagnóstico técnico.
           </div>
@@ -552,6 +552,20 @@
       <section class="cv-section">
         <h3 class="cv-section-title"><i class="fa-solid fa-briefcase"></i> Experiencia Profesional</h3>
         
+        <div class="cv-timeline-item">
+          <div class="timeline-header">
+            <div class="timeline-title">Jefe de Mantenimiento</div>
+            <div class="timeline-date">Sep. 2026 – Presente | Ecuador (Operación multisede: Quito, Machala, El Coca)</div>
+          </div>
+          <div class="timeline-company">Nefromedic S.A.</div>
+          <ul class="timeline-bullets">
+            <li>Desarrollo de herramientas de seguimiento de mantenimientos, control de indicadores clave de operatividad y generación de reportes técnicos multisede mediante Python (Pandas) y dashboards en Power BI (DAX, Power Query).</li>
+            <li>Ejecución de mantenimiento preventivo y correctivo, diagnóstico y calibración de equipos críticos de hemodiálisis (unidades Nipro y Nikkiso) e infraestructura médica de soporte.</li>
+            <li>Operación y supervisión de plantas de tratamiento de agua por ósmosis inversa, celdas de conductividad, circuitos hidráulicos y sistemas eléctricos de alta potencia.</li>
+            <li>Elaboración de informes de servicio técnico, gestión del ciclo de vida de filtros de endotoxinas y cumplimiento riguroso de normativas sanitarias y bioseguridad.</li>
+          </ul>
+        </div>
+
         <div class="cv-timeline-item">
           <div class="timeline-header">
             <div class="timeline-title">Pasante de Ingeniería Mecatrónica (I+D Aeroespacial)</div>
@@ -608,6 +622,20 @@
 
         <div class="project-entry">
           <div class="project-entry-title">
+            <span>0. Sistema de Monitoreo Nacional de Infraestructura Crítica (DB_mtt_nac)</span>
+            <div class="project-entry-links">
+              <a href="https://jose-beeb.github.io/DB_mtt_nac/" target="_blank"><i class="fa-solid fa-desktop"></i> Ver dashboard</a>
+              <a href="https://github.com/Jose-beeb/DB_mtt_nac" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+            </div>
+          </div>
+          <div class="project-entry-desc">
+            <p><strong>Arquitectura:</strong> Pipeline ETL reproducible en Python (Pandas) con pruebas automatizadas (<code>pytest</code>), log auditable de calidad (<code>JSON</code>) y modelo estrella en Power BI con medidas DAX (SLA 72h, MTTR, disponibilidad y mapa de Ecuador).</p>
+            <p><strong>Confidencialidad:</strong> Utiliza datos <strong>100% simulados</strong> (sin información real ni clínica).</p>
+          </div>
+        </div>
+
+        <div class="project-entry">
+          <div class="project-entry-title">
             <span>1. THE GOAT — Sistema Automatizado de Tarjetas de Regalo & RFID</span>
             <div class="project-entry-links">
               <a href="https://the-goat-giftcards.vercel.app" target="_blank"><i class="fa-solid fa-globe"></i> Ver aplicación</a>
@@ -638,7 +666,7 @@
           <div class="project-entry-title">
             <span>3. Compukit Taller — Sistema PWA de Gestión Técnica</span>
             <div class="project-entry-links">
-              <a href="https://jose-beeb.github.io/compukit-taller/" target="_blank"><i class="fa-solid fa-globe"></i> Ver aplicación</a>
+              <a href="https://compukit-taller.jaacunainusa.workers.dev" target="_blank"><i class="fa-solid fa-globe"></i> Ver aplicación</a>
               <a href="https://github.com/Jose-beeb/compukit-taller" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
             </div>
           </div>
@@ -691,6 +719,10 @@
       <section class="cv-section">
         <h3 class="cv-section-title"><i class="fa-solid fa-users"></i> Liderazgo y Experiencia Internacional</h3>
         <ul class="timeline-bullets" style="padding-left: 0; list-style: none;">
+          <li style="margin-bottom: 12px;">
+            <strong>Zonal Lead — IEEEXtreme 20.0</strong> <em>(2026)</em><br>
+            Coordinación zonal de ramas estudiantiles y seguimiento operativo de equipos en la competencia global de programación IEEE.
+          </li>
           <li style="margin-bottom: 12px;">
             <strong>Ecuador Section Lead — IEEEXtreme 19.0</strong> <em>(Mar. 2025 – Dic. 2025)</em><br>
             Coordinación nacional de ramas estudiantiles universitarias para la competencia global de programación, soporte a embajadores y gestión logística técnica.
