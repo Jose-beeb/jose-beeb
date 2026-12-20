@@ -625,6 +625,35 @@ function closeProjectModal() {
   document.body.style.overflow = '';
 }
 
+function openCertificateModal(imgSrc, titleKey, issuerKey) {
+  const modal = document.getElementById('project-preview-modal');
+  const mediaContainer = document.getElementById('project-modal-media');
+  const badgeEl = document.getElementById('project-modal-badge');
+  const titleEl = document.getElementById('project-modal-title');
+  const descEl = document.getElementById('project-modal-desc');
+  const actionsEl = document.getElementById('project-modal-actions');
+
+  if (!modal || !mediaContainer) return;
+
+  const currentLang = document.documentElement.lang || localStorage.getItem('portfolio_lang') || 'es';
+  const dict = (typeof translations !== 'undefined' && translations[currentLang]) ? translations[currentLang] : {};
+  const titleText = dict[titleKey] || titleKey;
+  const issuerText = dict[issuerKey] || issuerKey;
+
+  mediaContainer.innerHTML = `<img id="project-modal-main-img" src="${imgSrc}" alt="${escapeHtml(titleText)}" style="object-fit: contain; width: 100%; max-height: 70vh;">`;
+  badgeEl.innerHTML = `<i class="fa-solid fa-certificate"></i> ${currentLang === 'en' ? 'Certificate & Recognition' : 'Certificado y Reconocimiento'}`;
+  titleEl.textContent = titleText;
+  descEl.textContent = issuerText;
+  actionsEl.innerHTML = `
+    <a href="${imgSrc}" target="_blank" rel="noopener" class="modal-btn-action demo">
+      <i class="fa-solid fa-arrow-up-right-from-square"></i> <span>${currentLang === 'en' ? 'Open full size' : 'Abrir en tamaño completo'}</span>
+    </a>
+  `;
+
+  modal.classList.add('active');
+  document.body.style.overflow = 'hidden';
+}
+
 function initProjectModalListeners() {
   const modal = document.getElementById('project-preview-modal');
   const closeBtn = document.getElementById('btn-close-project-modal');

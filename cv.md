@@ -124,12 +124,15 @@ Sólida trayectoria de liderazgo internacional en **IEEE**, gestionando ramas es
 
 ---
 
-## 📜 Certificaciones
+## 📜 Certificaciones y Reconocimientos
 
 * **Global Leadership and Business Certification** — Clare College, University of Cambridge, UK *(2025)*.
 * **Taller Internacional EMPRETEC** — Corporación ConQuito / UNCTAD *(2025)*.
 * **Programa LÍDER LAB 2026** — Corporación Líderes para Gobernar *(2026)*.
-* **Multibody Simulation Onramp** — MathWorks *(2026)*.
+* **Multibody Simulation Onramp** — MathWorks *(2026)* · [Verificar credencial](https://matlabacademy.mathworks.com/progress/share/certificate.html?id=c3ce1f4d-2e33-48af-976e-07ccd6754495&).
+* **Youth Food Lab Cohort 2026 (Lorakipu)** — World Food Forum (FAO), Wageningen University & IAAS *(Oct. 2026)*.
+* **Ponente: IEEE Robotics and Automation Society (RAS)** — *"IEEE: Construyendo Comunidad Académica e Innovadora en la Universidad Central del Ecuador"* *(Jul. 2025)*.
+* **IEEE Regional Exemplary Student Branch Award 2025** — IEEE Region 9, Universidad de las Fuerzas Armadas ESPE IEEE Student Branch *(2025)*.
 
 ---
 
